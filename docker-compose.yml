@@ -30,7 +30,7 @@ services:
       retries: 5
 
   lavalink:
-    image: ghcr.io/lavalink-devs/lavalink:4.2.2-alpine
+    image: ghcr.io/lavalink-devs/lavalink:4.3.0-alpine
     restart: always
     env_file:
       - .env
